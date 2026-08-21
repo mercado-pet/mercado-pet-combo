@@ -1,0 +1,164 @@
+/* ESTILIZAÇÃO MERCADO PET COM PATINHA ILUSTRATIVA */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fefaf4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.card {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 30px 25px 20px 25px;
+    box-shadow: 0 10px 25px rgba(0, 51, 128, 0.12);
+    text-align: center;
+    max-width: 380px;
+    width: 100%;
+    border: 3px solid #ff6600;
+    position: relative;
+    box-sizing: border-box;
+}
+
+/* Tag de vagas com animação */
+.badge {
+    background-color: #ff6600;
+    color: #ffffff;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 800;
+    display: inline-block;
+    margin-bottom: 15px;
+    letter-spacing: 0.5px;
+    animation: pulse 1.8s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* Logo Ilustrativa */
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.paw-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.paw-svg {
+    width: 100%;
+    height: 100%;
+    filter: drop-shadow(0px 2px 4px rgba(255, 102, 0, 0.3));
+}
+
+.brand-name {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.brand-mercado {
+    color: #003380; /* Azul oficial */
+}
+
+.brand-pet {
+    color: #ff6600; /* Laranja oficial */
+}
+
+/* Faixa azul com o slogan */
+.slogan-ribbon {
+    background-color: #003380;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 12px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.title {
+    color: #003380;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+/* Caixa com a promoção */
+.combo-box {
+    background-color: #fff5eb;
+    border: 2px dashed #ff6600;
+    padding: 15px;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+
+.combo-title {
+    margin: 0;
+    font-size: 15px;
+    color: #003380;
+    font-weight: 700;
+}
+
+.combo-discount {
+    margin: 6px 0 0 0;
+    font-size: 18px;
+    color: #ff6600;
+    font-weight: 900;
+}
+
+.description {
+    color: #555555;
+    font-size: 14px;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+/* Botão de WhatsApp */
+.btn-whatsapp {
+    background-color: #25D366;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 18px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 14px;
+    display: block;
+    box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+    transition: all 0.3s ease;
+}
+
+.btn-whatsapp:hover {
+    background-color: #1ebc57;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(37, 211, 102, 0.4);
+}
+
+/* Rodapé */
+.footer-pills {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #f0e0d0;
+    font-size: 11px;
+    font-weight: 800;
+    color: #003380;
+}
